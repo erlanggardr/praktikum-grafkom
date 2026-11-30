@@ -1,0 +1,8 @@
+Unity 6000.3.29f1
+Linux 7.0 Ubuntu 24.04 64bit
+CPU: 13th Gen Intel(R) Core(TM) i7-13650HX
+GPU: Mesa Intel(R) Graphics (RPL-S) / OpenGLCore
+Scene: P13_SciFiBay_Night
+Camera: Cam1_BayOverview | (-5.80, 3.20, -5.60) | 55 deg
+120 warmup + 300 sample frames per phase | VSync off | No FPS cap | PostFX on
+Output Game View: 1280 × 720

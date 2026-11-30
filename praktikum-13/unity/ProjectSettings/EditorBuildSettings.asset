@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/P13_SciFiBay_Day.unity
+    guid: 7188d4285d62b076eb0e64f684c32740
+  - enabled: 1
+    path: Assets/Scenes/P13_SciFiBay_Night.unity
+    guid: bdfabde1c8eeebf02962f8cae1d96fce
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
