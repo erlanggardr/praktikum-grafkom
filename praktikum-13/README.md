@@ -9,8 +9,6 @@
 
 **Build Linux x86-64** · [Unduh ZIP](https://github.com/erlanggardr/praktikum-grafkom/releases/download/cargo-bay-final-v1.0/YOLO-Cargo-Bay-Linux-x86_64.zip). Ekstrak lalu jalankan `./YOLO-Cargo-Bay.x86_64` dari folder hasil ekstrak. Build diuji di Ubuntu 24.04 dengan OpenGL Core. [Day pada executable](screenshots/linux-build-day.jpg) · [Night pada executable](screenshots/linux-build-night.jpg)
 
-**Video demo EAS** · [Unduh MP4 1080p (4:36)](https://github.com/erlanggardr/praktikum-grafkom/releases/download/cargo-bay-final-v1.0/Demo_Final_YOLO_Cargo_Bay_EAS_Dubbing_2026-12-13_1080p.mp4). Demo mencakup eksplorasi, interaksi, pergantian Day/Night, Shader Graph, VFX, dan hasil optimasi.
-
 ## Menjalankan proyek
 
 Tambahkan folder `praktikum-13/unity/` di Unity Hub dan buka dengan Unity **6000.3.29f1**. Buka `Assets/Scenes/P13_SciFiBay_Day.unity` atau `P13_SciFiBay_Night.unity`, lalu tekan **Play**. Kedua scene, model FBX, material, Volume, prefab, dan bake sudah tersedia. Menu **YOLO** berisi generator, perintah bake, pemasangan FX pada scene yang sudah dibake, dan benchmark A/B. Regenerasi menyusun ulang kedua scene dan memerlukan bake ulang.
